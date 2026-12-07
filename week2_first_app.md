@@ -63,3 +63,7 @@ GitHub 저장소에 프로젝트 파일을 정상적으로 Push하였다.
 
 ### 실행 결과
 Flutter 프로젝트가 정상적으로 실행되는 것을 확인하였으며, 프로젝트 전체 소스코드를 개인 GitHub 저장소에 업로드하였다.
+![Uploading image.png…]()
+<img width="1106" height="559" alt="스크린샷 2026-12-07 204020" src="https://github.com/user-attachments/assets/cc66b538-73b8-4f1a-aeba-94bc36e0a448" />
+<img width="1109" height="574" alt="스크린샷 2026-12-07 204012" src="https://github.com/user-attachments/assets/19bb8ab9-3135-4597-9559-ea46ba136798" />
+
